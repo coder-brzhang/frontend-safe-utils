@@ -1,0 +1,29 @@
+{
+  "name": "frontend-safe-utils",
+  "version": "0.1.0",
+  "description": "TypeScript frontend security utility kit for XSS/CSRF/URL/redirect hardening",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "security",
+    "xss",
+    "csrf",
+    "redirect",
+    "frontend",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
